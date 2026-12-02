@@ -1,0 +1,18 @@
+{
+  "title": "My reading",
+  "greeting": "Welcome back, {{name}}",
+  "readingLevel": "Recommended for {{level}} readers",
+  "continueReading": "Continue reading",
+  "continueEmpty": "Books you are reading will appear here.",
+  "assignmentsDue": "Assignments due soon",
+  "assignmentsEmpty": "You have no assignments due this week.",
+  "streak": "Reading streak",
+  "days": "{{count}} days",
+  "recommendations": "Recommended for you",
+  "recommendationsEmpty": "No recommendations are available yet.",
+  "openBook": "Open book",
+  "pageOf": "Page {{page}} of {{count}}",
+  "allAssignments": "View all assignments",
+  "dueDate": "Due date: {{date}}",
+  "streakSummary": "{{streak}}: {{days}}"
+}

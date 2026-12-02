@@ -1,0 +1,18 @@
+{
+  "title": "Mes lectures",
+  "greeting": "Ravi de vous retrouver, {{name}}",
+  "readingLevel": "Suggestions pour les lecteurs de niveau {{level}}",
+  "continueReading": "Continuer la lecture",
+  "continueEmpty": "Les livres que vous lisez apparaîtront ici.",
+  "assignmentsDue": "Lectures à rendre bientôt",
+  "assignmentsEmpty": "Aucun devoir n’est à rendre cette semaine.",
+  "streak": "Série de lecture",
+  "days": "{{count}} jours",
+  "recommendations": "Suggestions pour vous",
+  "recommendationsEmpty": "Aucune suggestion n’est disponible pour le moment.",
+  "openBook": "Ouvrir le livre",
+  "pageOf": "Page {{page}} sur {{count}}",
+  "allAssignments": "Voir tous les devoirs",
+  "dueDate": "À rendre le : {{date}}",
+  "streakSummary": "{{streak}} : {{days}}"
+}

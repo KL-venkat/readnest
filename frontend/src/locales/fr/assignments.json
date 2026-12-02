@@ -1,0 +1,23 @@
+{
+  "title": "Mes devoirs",
+  "subtitle": "Livres attribués à vos classes.",
+  "empty": "Vous n’avez pas encore de devoir.",
+  "dueDate": "Date limite",
+  "noDueDate": "Aucune date limite",
+  "dueDateValue": "Date limite : {{date}}",
+  "openBook": "Ouvrir le livre attribué",
+  "assignmentNote": "Note de l’enseignant",
+  "joinClassTitle": "Rejoindre une classe",
+  "joinClassDescription": "Saisissez le code d’accès communiqué par votre enseignant.",
+  "joinCodeLabel": "Code d’accès de la classe",
+  "joinCodePlaceholder": "Saisir le code",
+  "joinClassButton": "Rejoindre la classe",
+  "joinSuccess": "Vous avez rejoint {{className}}.",
+  "joinError": "Impossible de rejoindre la classe. Vérifiez le code et réessayez.",
+  "status": {
+    "NOT_STARTED": "Pas commencé",
+    "IN_PROGRESS": "En cours",
+    "COMPLETED": "Terminé",
+    "OVERDUE": "En retard"
+  }
+}

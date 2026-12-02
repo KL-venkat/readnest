@@ -1,0 +1,40 @@
+{
+  "title": "Explorer la bibliothèque",
+  "description": "Trouvez une histoire à lire, à découvrir et à apprécier.",
+  "loadingBooks": "Chargement des livres",
+  "searchLabel": "Rechercher des livres",
+  "searchPlaceholder": "Rechercher par titre ou par histoire",
+  "empty": "Aucun livre ne correspond encore à votre recherche.",
+  "read": "Lire ce livre",
+  "level": "Niveau de lecture",
+  "languages": "Langues disponibles",
+  "levelValue": "Niveau de lecture : {{level}}",
+  "languagesValue": "Langues disponibles : {{languages}}",
+  "unspecified": "Non précisé",
+  "filters": {
+    "language": "Langue du livre",
+    "readingLevel": "Niveau de lecture",
+    "genre": "Genre",
+    "allLanguages": "Toutes les langues",
+    "allLevels": "Tous les niveaux",
+    "allGenres": "Tous les genres"
+  },
+  "pagination": {
+    "navigation": "Pages de la bibliothèque",
+    "page": "Page {{page}} sur {{count}}",
+    "previous": "Page précédente",
+    "next": "Page suivante"
+  },
+  "detail": {
+    "description": "À propos de ce livre",
+    "genres": "Genres",
+    "license": "Licence",
+    "source": "Attribution de la source",
+    "editions": "Éditions disponibles",
+    "start": "Commencer la lecture",
+    "continue": "Continuer la lecture",
+    "notFound": "Ce livre n’est pas disponible.",
+    "readEdition": "Lire cette édition",
+    "progressError": "Impossible de charger votre progression de lecture."
+  }
+}

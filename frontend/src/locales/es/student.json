@@ -1,0 +1,18 @@
+{
+  "title": "Mi lectura",
+  "greeting": "Te damos la bienvenida, {{name}}",
+  "readingLevel": "Recomendados para lectores de nivel {{level}}",
+  "continueReading": "Seguir leyendo",
+  "continueEmpty": "Aquí aparecerán los libros que estás leyendo.",
+  "assignmentsDue": "Tareas que vencen pronto",
+  "assignmentsEmpty": "No tienes tareas que venzan esta semana.",
+  "streak": "Racha de lectura",
+  "days": "{{count}} días",
+  "recommendations": "Recomendados para ti",
+  "recommendationsEmpty": "Todavía no hay recomendaciones disponibles.",
+  "openBook": "Abrir libro",
+  "pageOf": "Página {{page}} de {{count}}",
+  "allAssignments": "Ver todas las tareas",
+  "dueDate": "Fecha de entrega: {{date}}",
+  "streakSummary": "{{streak}}: {{days}}"
+}

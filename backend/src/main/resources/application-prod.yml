@@ -1,0 +1,42 @@
+# Purpose: configure production database settings through environment variables.
+spring:
+  datasource:
+    url: ${DATABASE_URL}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 1
+      connection-timeout: 30000
+      validation-timeout: 5000
+      max-lifetime: 1740000
+      data-source-properties:
+        sslmode: require
+  main:
+    lazy-initialization: true
+  flyway:
+    connect-retries: 10
+server:
+  shutdown: graceful
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+      probes:
+        enabled: true
+readnest:
+  jwt:
+    secret: ${JWT_SECRET}
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS}
+  seed-demo-data: ${SEED_DEMO_DATA:false}
+  demo-user-password: ${READNEST_DEMO_USER_PASSWORD:}
+  google-books-api-key: ${GOOGLE_BOOKS_API_KEY:}
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false

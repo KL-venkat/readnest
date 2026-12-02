@@ -1,0 +1,40 @@
+{
+  "title": "Explore the library",
+  "description": "Find a story to read, learn, and enjoy.",
+  "loadingBooks": "Loading books",
+  "searchLabel": "Search books",
+  "searchPlaceholder": "Search by title or story",
+  "empty": "No books match your search yet.",
+  "read": "Read this book",
+  "level": "Reading level",
+  "languages": "Available languages",
+  "levelValue": "Reading level: {{level}}",
+  "languagesValue": "Available languages: {{languages}}",
+  "unspecified": "Not specified",
+  "filters": {
+    "language": "Book language",
+    "readingLevel": "Reading level",
+    "genre": "Genre",
+    "allLanguages": "All languages",
+    "allLevels": "All levels",
+    "allGenres": "All genres"
+  },
+  "pagination": {
+    "navigation": "Library pages",
+    "page": "Page {{page}} of {{count}}",
+    "previous": "Previous page",
+    "next": "Next page"
+  },
+  "detail": {
+    "description": "About this book",
+    "genres": "Genres",
+    "license": "License",
+    "source": "Source attribution",
+    "editions": "Available editions",
+    "start": "Start reading",
+    "continue": "Continue reading",
+    "notFound": "This book is not available.",
+    "readEdition": "Read this edition",
+    "progressError": "Your reading progress could not be loaded."
+  }
+}

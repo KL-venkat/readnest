@@ -1,0 +1,38 @@
+{
+  "brand": "Readnest",
+  "tagline": "Un mundo de historias para cada lector.",
+  "navigation": "Navegación principal",
+  "languageLabel": "Elegir idioma",
+  "nav": {
+    "library": "Biblioteca",
+    "home": "Mi lectura",
+    "assignments": "Mis tareas",
+    "badges": "Mis insignias",
+    "teacher": "Enseñanza",
+    "quizzes": "Cuestionarios",
+    "admin": "Administración",
+    "login": "Iniciar sesión",
+    "register": "Crear cuenta",
+    "logout": "Cerrar sesión"
+  },
+  "loading": "Cargando",
+  "loadingMessage": "Espera mientras preparamos la página.",
+  "skipToContent": "Ir al contenido principal",
+  "serverWake": {
+    "title": "Iniciando el servidor",
+    "message": "El servicio está iniciándose después de un período de inactividad. Puede tardar hasta un minuto.",
+    "unavailable": "No pudimos contactar con el servicio. Revisa tu conexión e inténtalo de nuevo."
+  },
+  "errorTitle": "Algo salió mal",
+  "errorMessage": "No pudimos cargar esta información. Inténtalo de nuevo.",
+  "emptyTitle": "Todavía no hay nada",
+  "emptyMessage": "No hay contenido disponible en este momento.",
+  "retry": "Intentar de nuevo",
+  "footer": "Readnest · La lectura nos une.",
+  "dismiss": "Cerrar",
+  "errors": {
+    "connection": "No pudimos conectar con el servicio. Revisa tu conexión e inténtalo de nuevo.",
+    "logout": "No pudimos completar el cierre de sesión en el servicio.",
+    "preferenceSave": "El idioma cambió aquí, pero no pudimos guardarlo en tu cuenta."
+  }
+}

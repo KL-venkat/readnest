@@ -1,0 +1,23 @@
+{
+  "title": "मेरे कार्य",
+  "subtitle": "आपकी कक्षाओं को दी गई पुस्तकें।",
+  "empty": "आपको अभी कोई कार्य नहीं दिया गया है।",
+  "dueDate": "देय तिथि",
+  "noDueDate": "कोई देय तिथि नहीं",
+  "dueDateValue": "देय तिथि: {{date}}",
+  "openBook": "दी गई पुस्तक खोलें",
+  "assignmentNote": "शिक्षक की टिप्पणी",
+  "joinClassTitle": "कक्षा में शामिल हों",
+  "joinClassDescription": "शिक्षक से मिला जुड़ने का कोड दर्ज करें।",
+  "joinCodeLabel": "कक्षा का जुड़ने का कोड",
+  "joinCodePlaceholder": "कोड दर्ज करें",
+  "joinClassButton": "कक्षा में शामिल हों",
+  "joinSuccess": "आप {{className}} में शामिल हो गए।",
+  "joinError": "कक्षा में शामिल नहीं हो सके। कोड जाँचकर फिर प्रयास करें।",
+  "status": {
+    "NOT_STARTED": "शुरू नहीं हुआ",
+    "IN_PROGRESS": "जारी है",
+    "COMPLETED": "पूरा हुआ",
+    "OVERDUE": "देरी हो गई"
+  }
+}

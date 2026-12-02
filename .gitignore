@@ -1,0 +1,12 @@
+# Purpose: exclude generated files and local secrets from version control.
+/backend/target/
+/frontend/node_modules/
+/frontend/dist/
+.env
+.env.*
+!.env.example
+/backend/uploads/
+.DS_Store
+.idea/
+.vscode/
+

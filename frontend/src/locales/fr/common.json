@@ -1,0 +1,38 @@
+{
+  "brand": "Readnest",
+  "tagline": "Un monde d’histoires pour chaque lecteur.",
+  "navigation": "Navigation principale",
+  "languageLabel": "Choisir la langue",
+  "nav": {
+    "library": "Bibliothèque",
+    "home": "Mes lectures",
+    "assignments": "Mes devoirs",
+    "badges": "Mes badges",
+    "teacher": "Enseignement",
+    "quizzes": "Quiz",
+    "admin": "Administration",
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "logout": "Se déconnecter"
+  },
+  "loading": "Chargement",
+  "loadingMessage": "Veuillez patienter pendant la préparation de la page.",
+  "skipToContent": "Aller au contenu principal",
+  "serverWake": {
+    "title": "Réveil du serveur",
+    "message": "Le service redémarre après une période d’inactivité. Cela peut prendre jusqu’à une minute.",
+    "unavailable": "Impossible de joindre le service. Vérifiez votre connexion et réessayez."
+  },
+  "errorTitle": "Une erreur s’est produite",
+  "errorMessage": "Impossible de charger ces informations. Veuillez réessayer.",
+  "emptyTitle": "Rien pour le moment",
+  "emptyMessage": "Aucun contenu n’est disponible pour l’instant.",
+  "retry": "Réessayer",
+  "footer": "Readnest · La lecture nous rassemble.",
+  "dismiss": "Fermer",
+  "errors": {
+    "connection": "Impossible de joindre le service. Vérifiez votre connexion et réessayez.",
+    "logout": "La déconnexion auprès du service n’a pas abouti.",
+    "preferenceSave": "La langue a changé ici, mais n’a pas pu être enregistrée dans votre compte."
+  }
+}

@@ -1,0 +1,9 @@
+# Purpose: configure the local development database connection.
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/readnest?user=readnest&password=readnest}
+    driver-class-name: org.postgresql.Driver
+readnest:
+  seed-demo-data: ${SEED_DEMO_DATA:true}
+  upload-dir: ${READNEST_UPLOAD_DIR:uploads}
+  upload-public-base-url: ${READNEST_UPLOAD_PUBLIC_BASE_URL:http://localhost:8080/uploads}

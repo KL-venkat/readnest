@@ -1,0 +1,18 @@
+{
+  "title": "எனது வாசிப்பு",
+  "greeting": "மீண்டும் வரவேற்கிறோம், {{name}}",
+  "readingLevel": "{{level}} நிலை வாசகர்களுக்கான பரிந்துரைகள்",
+  "continueReading": "தொடர்ந்து படி",
+  "continueEmpty": "நீங்கள் படிக்கும் புத்தகங்கள் இங்கே தோன்றும்.",
+  "assignmentsDue": "விரைவில் முடிக்க வேண்டிய பணிகள்",
+  "assignmentsEmpty": "இந்த வாரம் முடிக்க வேண்டிய பணிகள் இல்லை.",
+  "streak": "தொடர் வாசிப்பு நாட்கள்",
+  "days": "{{count}} நாட்கள்",
+  "recommendations": "உங்களுக்கான பரிந்துரைகள்",
+  "recommendationsEmpty": "இன்னும் பரிந்துரைகள் இல்லை.",
+  "openBook": "புத்தகத்தைத் திற",
+  "pageOf": "{{count}} பக்கங்களில் {{page}}-ஆம் பக்கம்",
+  "allAssignments": "அனைத்து பணிகளையும் காண்க",
+  "dueDate": "கடைசி நாள்: {{date}}",
+  "streakSummary": "{{streak}}: {{days}}"
+}

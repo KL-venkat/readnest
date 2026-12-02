@@ -1,0 +1,40 @@
+{
+  "title": "पुस्तकालय देखें",
+  "description": "पढ़ने, सीखने और आनंद लेने के लिए कहानी खोजें।",
+  "loadingBooks": "पुस्तकें लोड हो रही हैं",
+  "searchLabel": "पुस्तकें खोजें",
+  "searchPlaceholder": "शीर्षक या कहानी से खोजें",
+  "empty": "आपकी खोज से मेल खाती कोई पुस्तक नहीं मिली।",
+  "read": "यह पुस्तक पढ़ें",
+  "level": "पठन स्तर",
+  "languages": "उपलब्ध भाषाएँ",
+  "levelValue": "पठन स्तर: {{level}}",
+  "languagesValue": "उपलब्ध भाषाएँ: {{languages}}",
+  "unspecified": "निर्दिष्ट नहीं",
+  "filters": {
+    "language": "पुस्तक की भाषा",
+    "readingLevel": "पठन स्तर",
+    "genre": "विधा",
+    "allLanguages": "सभी भाषाएँ",
+    "allLevels": "सभी स्तर",
+    "allGenres": "सभी विधाएँ"
+  },
+  "pagination": {
+    "navigation": "पुस्तकालय के पृष्ठ",
+    "page": "पृष्ठ {{page}}, कुल {{count}}",
+    "previous": "पिछला पृष्ठ",
+    "next": "अगला पृष्ठ"
+  },
+  "detail": {
+    "description": "इस पुस्तक के बारे में",
+    "genres": "विधाएँ",
+    "license": "लाइसेंस",
+    "source": "स्रोत का उल्लेख",
+    "editions": "उपलब्ध संस्करण",
+    "start": "पढ़ना शुरू करें",
+    "continue": "पढ़ना जारी रखें",
+    "notFound": "यह पुस्तक उपलब्ध नहीं है।",
+    "readEdition": "यह संस्करण पढ़ें",
+    "progressError": "आपकी पढ़ने की प्रगति लोड नहीं हो सकी।"
+  }
+}

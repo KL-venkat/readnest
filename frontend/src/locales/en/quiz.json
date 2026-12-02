@@ -1,0 +1,138 @@
+{
+  "title": "Reading quizzes",
+  "empty": "There are no quizzes to take yet. Keep exploring the library.",
+  "catalog": {
+    "title": "Quizzes for your books",
+    "description": "Check what you have learned from the books you have read.",
+    "questionCount": "{{count}} questions",
+    "start": "Start quiz",
+    "continue": "Continue quiz",
+    "viewBook": "View book",
+    "attemptsRemaining": "{{count}} attempts remaining",
+    "unlimitedAttempts": "Retakes available",
+    "noAttempts": "No attempts remaining",
+    "empty": "No book quizzes are available right now."
+  },
+  "attempt": {
+    "title": "Book quiz",
+    "questionProgress": "Question {{current}} of {{count}}",
+    "previous": "Previous",
+    "next": "Next",
+    "submit": "Submit answers",
+    "submitting": "Submitting…",
+    "chooseAnswer": "Choose one answer",
+    "answerRequired": "Choose an answer before continuing.",
+    "loadFailed": "The quiz could not be loaded.",
+    "startFailed": "The quiz attempt could not be started.",
+    "retry": "Retry",
+    "submitFailed": "Your answers could not be submitted. Try again.",
+    "languageUsed": "Quiz language: {{language}}",
+    "fallbackNotice": "This quiz is shown in {{language}} because a translation is not available in your selected language.",
+    "returnToQuizzes": "Back to quizzes"
+  },
+  "results": {
+    "title": "Quiz results",
+    "score": "Your score: {{score}}%",
+    "time": "Time: {{seconds}} seconds",
+    "correct": "Correct",
+    "incorrect": "Not quite",
+    "correctSelected": "Correct — your answer: {{answer}}",
+    "incorrectSelected": "Your answer: {{answer}}",
+    "numberedQuestion": "{{number}}. {{question}}",
+    "correctAnswer": "Correct answer: {{answer}}",
+    "explanation": "Why",
+    "explanationValue": "Explanation: {{explanation}}",
+    "retake": "Try again",
+    "retakeUnavailable": "No attempts remaining for this assignment.",
+    "badge": "A new badge was earned!"
+  },
+  "badges": {
+    "title": "My badges",
+    "description": "Celebrate your reading and quiz milestones.",
+    "streak": "Reading streak",
+    "currentStreak": "{{count}} days",
+    "longestStreak": "Longest streak: {{count}} days",
+    "earned": "Earned",
+    "progressCount": "Badges earned: {{earned}} of {{total}}",
+    "locked": "Not earned yet",
+    "earnedOn": "Earned {{date}}",
+    "empty": "Badges will appear here as you read and learn.",
+    "earnedToast": "Badge earned!",
+    "catalog": {
+      "FIRST_BOOK": {
+        "name": "First Book",
+        "description": "Complete your first book."
+      },
+      "SEVEN_DAY_STREAK": {
+        "name": "Seven-Day Streak",
+        "description": "Read for at least five minutes a day for seven days in a row."
+      },
+      "QUIZ_MASTER": {
+        "name": "Quiz Master",
+        "description": "Earn a score of 80% or higher on five quizzes."
+      },
+      "POLYGLOT": {
+        "name": "Polyglot",
+        "description": "Read for at least five minutes in each of three languages."
+      }
+    }
+  },
+  "builder": {
+    "title": "Quiz builder",
+    "description": "Create translated questions for books assigned to this class.",
+    "book": "Book",
+    "selectBook": "Choose a book",
+    "assignmentLabel": "{{book}} ({{language}})",
+    "language": "Translation language",
+    "question": "Question {{number}}",
+    "questionType": "Question type",
+    "multipleChoice": "Multiple choice",
+    "trueFalse": "True or false",
+    "questionText": "Question",
+    "option": "Option {{number}}",
+    "correctAnswer": "Correct answer",
+    "options": "Answer options",
+    "explanation": "Explanation",
+    "addQuestion": "Add question",
+    "addOption": "Add option",
+    "removeOption": "Remove option",
+    "removeQuestion": "Remove question",
+    "save": "Save quiz",
+    "saving": "Saving…",
+    "saved": "Quiz saved.",
+    "saveFailed": "The quiz could not be saved.",
+    "translationsHint": "English is required. Add translations in any of the other supported languages.",
+    "empty": "Assign a book to this class before creating its quiz.",
+    "invalid": "Add an English question, explanation, and at least two options for every question.",
+    "chooseEdition": "Select the published book edition used for this assignment."
+  },
+  "leaderboard": {
+    "title": "Class leaderboard",
+    "description": "Opt-in classmates can see first names and points earned for reading and quizzes.",
+    "class": "Class",
+    "points": "{{count}} points",
+    "rank": "Rank {{rank}}",
+    "rankedName": "{{rank}}. {{name}}",
+    "disabled": "This class leaderboard is not enabled.",
+    "empty": "No leaderboard points yet. Read and take quizzes to get started.",
+    "privacy": "Your name appears only when your teacher enables the leaderboard.",
+    "enable": "Enable class leaderboard",
+    "disable": "Disable class leaderboard",
+    "saving": "Saving…",
+    "updated": "Leaderboard setting updated.",
+    "updateFailed": "The leaderboard setting could not be changed.",
+    "notOptedIn": "Your teacher has not enabled a leaderboard for any of your classes."
+  },
+  "assignments": {
+    "maxAttempts": "{{count}} quiz attempts allowed"
+  },
+  "classResults": {
+    "backToClass": "Back to class",
+    "title": "Quiz results",
+    "student": "Student",
+    "book": "Book",
+    "score": "Score",
+    "completed": "Completed",
+    "empty": "No quiz attempts have been submitted yet."
+  }
+}

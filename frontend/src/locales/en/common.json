@@ -1,0 +1,38 @@
+{
+  "brand": "Readnest",
+  "tagline": "A world of stories for every reader.",
+  "navigation": "Main navigation",
+  "languageLabel": "Choose language",
+  "nav": {
+    "library": "Library",
+    "home": "My reading",
+    "assignments": "My assignments",
+    "badges": "My badges",
+    "teacher": "Teaching",
+    "quizzes": "Quizzes",
+    "admin": "Administration",
+    "login": "Sign in",
+    "register": "Create account",
+    "logout": "Sign out"
+  },
+  "loading": "Loading",
+  "loadingMessage": "Please wait while we prepare your page.",
+  "skipToContent": "Skip to main content",
+  "serverWake": {
+    "title": "Waking up the server",
+    "message": "The service is starting after a period of inactivity. This can take up to a minute.",
+    "unavailable": "We could not reach the service. Check your connection and try again."
+  },
+  "errorTitle": "Something went wrong",
+  "errorMessage": "We could not load this information. Please try again.",
+  "emptyTitle": "Nothing here yet",
+  "emptyMessage": "There is no content to show right now.",
+  "retry": "Try again",
+  "footer": "Readnest · Reading brings us together.",
+  "dismiss": "Dismiss",
+  "errors": {
+    "connection": "We could not reach the service. Check your connection and try again.",
+    "logout": "We could not complete sign out with the service.",
+    "preferenceSave": "Your language changed here, but we could not save it to your account."
+  }
+}

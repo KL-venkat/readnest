@@ -1,0 +1,138 @@
+{
+  "title": "Cuestionarios de lectura",
+  "empty": "Todavía no hay cuestionarios disponibles. Sigue explorando la biblioteca.",
+  "catalog": {
+    "title": "Cuestionarios de tus libros",
+    "description": "Comprueba lo que has aprendido de los libros que has leído.",
+    "questionCount": "{{count}} preguntas",
+    "start": "Empezar cuestionario",
+    "continue": "Continuar cuestionario",
+    "viewBook": "Ver libro",
+    "attemptsRemaining": "Quedan {{count}} intentos",
+    "unlimitedAttempts": "Puedes volver a intentarlo",
+    "noAttempts": "No quedan intentos",
+    "empty": "No hay cuestionarios de libros disponibles ahora."
+  },
+  "attempt": {
+    "title": "Cuestionario del libro",
+    "questionProgress": "Pregunta {{current}} de {{count}}",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "submit": "Enviar respuestas",
+    "submitting": "Enviando…",
+    "chooseAnswer": "Elige una respuesta",
+    "answerRequired": "Elige una respuesta antes de continuar.",
+    "loadFailed": "No se pudo cargar el cuestionario.",
+    "startFailed": "No se pudo iniciar el intento.",
+    "retry": "Volver a intentar",
+    "submitFailed": "No se pudieron enviar tus respuestas. Inténtalo de nuevo.",
+    "languageUsed": "Idioma del cuestionario: {{language}}",
+    "fallbackNotice": "El cuestionario aparece en {{language}} porque no hay una traducción en el idioma seleccionado.",
+    "returnToQuizzes": "Volver a los cuestionarios"
+  },
+  "results": {
+    "title": "Resultados del cuestionario",
+    "score": "Tu puntuación: {{score}}%",
+    "time": "Tiempo: {{seconds}} segundos",
+    "correct": "Correcta",
+    "incorrect": "No exactamente",
+    "correctSelected": "Correcta — tu respuesta: {{answer}}",
+    "incorrectSelected": "Tu respuesta: {{answer}}",
+    "numberedQuestion": "{{number}}. {{question}}",
+    "correctAnswer": "Respuesta correcta: {{answer}}",
+    "explanation": "Explicación",
+    "explanationValue": "Explicación: {{explanation}}",
+    "retake": "Intentarlo de nuevo",
+    "retakeUnavailable": "No quedan intentos para esta tarea.",
+    "badge": "¡Has ganado una insignia!"
+  },
+  "badges": {
+    "title": "Mis insignias",
+    "description": "Celebra tus logros de lectura y aprendizaje.",
+    "streak": "Racha de lectura",
+    "currentStreak": "{{count}} días",
+    "longestStreak": "Racha más larga: {{count}} días",
+    "earned": "Conseguida",
+    "progressCount": "Insignias conseguidas: {{earned}} de {{total}}",
+    "locked": "Aún no conseguida",
+    "earnedOn": "Conseguida el {{date}}",
+    "empty": "Tus insignias aparecerán aquí mientras lees y aprendes.",
+    "earnedToast": "¡Insignia conseguida!",
+    "catalog": {
+      "FIRST_BOOK": {
+        "name": "Primer libro",
+        "description": "Termina tu primer libro."
+      },
+      "SEVEN_DAY_STREAK": {
+        "name": "Racha de siete días",
+        "description": "Lee al menos cinco minutos al día durante siete días seguidos."
+      },
+      "QUIZ_MASTER": {
+        "name": "Experto en cuestionarios",
+        "description": "Consigue al menos un 80 % en cinco cuestionarios."
+      },
+      "POLYGLOT": {
+        "name": "Políglota",
+        "description": "Lee al menos cinco minutos en cada una de tres lenguas."
+      }
+    }
+  },
+  "builder": {
+    "title": "Editor de cuestionarios",
+    "description": "Crea preguntas traducidas para los libros asignados a esta clase.",
+    "book": "Libro",
+    "selectBook": "Elige un libro",
+    "assignmentLabel": "{{book}} ({{language}})",
+    "language": "Idioma de traducción",
+    "question": "Pregunta {{number}}",
+    "questionType": "Tipo de pregunta",
+    "multipleChoice": "Opción múltiple",
+    "trueFalse": "Verdadero o falso",
+    "questionText": "Pregunta",
+    "option": "Opción {{number}}",
+    "correctAnswer": "Respuesta correcta",
+    "options": "Opciones de respuesta",
+    "explanation": "Explicación",
+    "addQuestion": "Añadir pregunta",
+    "addOption": "Añadir opción",
+    "removeOption": "Eliminar opción",
+    "removeQuestion": "Eliminar pregunta",
+    "save": "Guardar cuestionario",
+    "saving": "Guardando…",
+    "saved": "Cuestionario guardado.",
+    "saveFailed": "No se pudo guardar el cuestionario.",
+    "translationsHint": "El inglés es obligatorio. Añade traducciones en los otros idiomas disponibles.",
+    "empty": "Asigna un libro a esta clase antes de crear su cuestionario.",
+    "invalid": "Añade una pregunta y explicación en inglés, y al menos dos opciones para cada pregunta.",
+    "chooseEdition": "Selecciona la edición publicada del libro asignado."
+  },
+  "leaderboard": {
+    "title": "Clasificación de la clase",
+    "description": "Los compañeros que acepten pueden ver nombres y puntos por leer y completar cuestionarios.",
+    "class": "Clase",
+    "points": "{{count}} puntos",
+    "rank": "Puesto {{rank}}",
+    "rankedName": "{{rank}}. {{name}}",
+    "disabled": "La clasificación de esta clase no está activada.",
+    "empty": "Aún no hay puntos. Lee y completa cuestionarios para empezar.",
+    "privacy": "Tu nombre solo aparece si tu docente activa la clasificación.",
+    "enable": "Activar clasificación de la clase",
+    "disable": "Desactivar clasificación de la clase",
+    "saving": "Guardando…",
+    "updated": "Se actualizó la configuración de la clasificación.",
+    "updateFailed": "No se pudo cambiar la configuración de la clasificación.",
+    "notOptedIn": "Tu docente no ha activado la clasificación en ninguna de tus clases."
+  },
+  "assignments": {
+    "maxAttempts": "{{count}} intentos de cuestionario permitidos"
+  },
+  "classResults": {
+    "backToClass": "Volver a la clase",
+    "title": "Resultados del cuestionario",
+    "student": "Estudiante",
+    "book": "Libro",
+    "score": "Puntuación",
+    "completed": "Completado",
+    "empty": "Todavía no se ha enviado ningún intento."
+  }
+}

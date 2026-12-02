@@ -1,0 +1,23 @@
+{
+  "title": "My assignments",
+  "subtitle": "Books assigned to your classes.",
+  "empty": "You do not have any assignments yet.",
+  "dueDate": "Due date",
+  "noDueDate": "No due date",
+  "dueDateValue": "Due date: {{date}}",
+  "openBook": "Open assigned book",
+  "assignmentNote": "Teacher’s note",
+  "joinClassTitle": "Join a class",
+  "joinClassDescription": "Enter the join code shared by your teacher.",
+  "joinCodeLabel": "Class join code",
+  "joinCodePlaceholder": "Enter code",
+  "joinClassButton": "Join class",
+  "joinSuccess": "You joined {{className}}.",
+  "joinError": "The class could not be joined. Check the code and try again.",
+  "status": {
+    "NOT_STARTED": "Not started",
+    "IN_PROGRESS": "In progress",
+    "COMPLETED": "Completed",
+    "OVERDUE": "Overdue"
+  }
+}

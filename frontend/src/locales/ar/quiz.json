@@ -1,0 +1,138 @@
+{
+  "title": "اختبارات القراءة",
+  "empty": "لا توجد اختبارات متاحة الآن. تابع استكشاف المكتبة.",
+  "catalog": {
+    "title": "اختبارات كتبك",
+    "description": "تحقق مما تعلمته من الكتب التي قرأتها.",
+    "questionCount": "{{count}} أسئلة",
+    "start": "ابدأ الاختبار",
+    "continue": "تابع الاختبار",
+    "viewBook": "عرض الكتاب",
+    "attemptsRemaining": "المحاولات المتبقية: {{count}}",
+    "unlimitedAttempts": "يمكنك إعادة المحاولة",
+    "noAttempts": "لا توجد محاولات متبقية",
+    "empty": "لا تتوفر اختبارات للكتب الآن."
+  },
+  "attempt": {
+    "title": "اختبار الكتاب",
+    "questionProgress": "السؤال {{current}} من {{count}}",
+    "previous": "السابق",
+    "next": "التالي",
+    "submit": "إرسال الإجابات",
+    "submitting": "جارٍ الإرسال…",
+    "chooseAnswer": "اختر إجابة واحدة",
+    "answerRequired": "اختر إجابة قبل المتابعة.",
+    "loadFailed": "تعذر تحميل الاختبار.",
+    "startFailed": "تعذر بدء محاولة الاختبار.",
+    "retry": "أعد المحاولة",
+    "submitFailed": "تعذر إرسال إجاباتك. حاول مرة أخرى.",
+    "languageUsed": "لغة الاختبار: {{language}}",
+    "fallbackNotice": "يُعرض هذا الاختبار باللغة {{language}} لعدم توفر ترجمة باللغة التي اخترتها.",
+    "returnToQuizzes": "العودة إلى الاختبارات"
+  },
+  "results": {
+    "title": "نتائج الاختبار",
+    "score": "نتيجتك: {{score}}٪",
+    "time": "الوقت: {{seconds}} ثانية",
+    "correct": "صحيح",
+    "incorrect": "ليست الإجابة الصحيحة",
+    "correctSelected": "صحيح — إجابتك: {{answer}}",
+    "incorrectSelected": "إجابتك: {{answer}}",
+    "numberedQuestion": "{{number}}. {{question}}",
+    "correctAnswer": "الإجابة الصحيحة: {{answer}}",
+    "explanation": "التوضيح",
+    "explanationValue": "التوضيح: {{explanation}}",
+    "retake": "حاول مرة أخرى",
+    "retakeUnavailable": "لا توجد محاولات متبقية لهذا التكليف.",
+    "badge": "لقد حصلت على شارة جديدة!"
+  },
+  "badges": {
+    "title": "شاراتي",
+    "description": "احتفل بإنجازاتك في القراءة والتعلم.",
+    "streak": "سلسلة القراءة",
+    "currentStreak": "{{count}} أيام",
+    "longestStreak": "أطول سلسلة: {{count}} أيام",
+    "earned": "مكتسبة",
+    "progressCount": "الشارات المكتسبة: {{earned}} من {{total}}",
+    "locked": "لم تُكتسب بعد",
+    "earnedOn": "اكتُسبت في {{date}}",
+    "empty": "ستظهر شاراتك هنا كلما قرأت وتعلمت.",
+    "earnedToast": "حصلت على شارة!",
+    "catalog": {
+      "FIRST_BOOK": {
+        "name": "الكتاب الأول",
+        "description": "أكمل كتابك الأول."
+      },
+      "SEVEN_DAY_STREAK": {
+        "name": "سلسلة سبعة أيام",
+        "description": "اقرأ خمس دقائق على الأقل يوميًا لسبعة أيام متتالية."
+      },
+      "QUIZ_MASTER": {
+        "name": "خبير الاختبارات",
+        "description": "احصل على نتيجة ٨٠٪ أو أعلى في خمسة اختبارات."
+      },
+      "POLYGLOT": {
+        "name": "متعدد اللغات",
+        "description": "اقرأ خمس دقائق على الأقل بكل واحدة من ثلاث لغات."
+      }
+    }
+  },
+  "builder": {
+    "title": "منشئ الاختبارات",
+    "description": "أنشئ أسئلة مترجمة للكتب المكلّفة لهذا الصف.",
+    "book": "الكتاب",
+    "selectBook": "اختر كتابًا",
+    "assignmentLabel": "{{book}} ({{language}})",
+    "language": "لغة الترجمة",
+    "question": "السؤال {{number}}",
+    "questionType": "نوع السؤال",
+    "multipleChoice": "اختيار من متعدد",
+    "trueFalse": "صح أم خطأ",
+    "questionText": "السؤال",
+    "option": "الخيار {{number}}",
+    "correctAnswer": "الإجابة الصحيحة",
+    "options": "خيارات الإجابة",
+    "explanation": "التوضيح",
+    "addQuestion": "أضف سؤالًا",
+    "addOption": "أضف خيارًا",
+    "removeOption": "احذف الخيار",
+    "removeQuestion": "احذف السؤال",
+    "save": "احفظ الاختبار",
+    "saving": "جارٍ الحفظ…",
+    "saved": "تم حفظ الاختبار.",
+    "saveFailed": "تعذر حفظ الاختبار.",
+    "translationsHint": "الإنجليزية مطلوبة. أضف ترجمات بأي من اللغات المدعومة الأخرى.",
+    "empty": "عيّن كتابًا لهذا الصف قبل إنشاء اختباره.",
+    "invalid": "أضف سؤالًا وتوضيحًا باللغة الإنجليزية وخيارين على الأقل لكل سؤال.",
+    "chooseEdition": "اختر نسخة الكتاب المنشورة المستخدمة في هذا التكليف."
+  },
+  "leaderboard": {
+    "title": "لوحة ترتيب الصف",
+    "description": "يمكن للطلاب المشاركين رؤية الأسماء الأولى والنقاط المكتسبة من القراءة والاختبارات.",
+    "class": "الصف",
+    "points": "{{count}} نقطة",
+    "rank": "المرتبة {{rank}}",
+    "rankedName": "{{rank}}. {{name}}",
+    "disabled": "لوحة ترتيب هذا الصف غير مفعّلة.",
+    "empty": "لا توجد نقاط بعد. اقرأ وأكمل الاختبارات للبدء.",
+    "privacy": "لن يظهر اسمك إلا إذا فعّل المعلم لوحة الترتيب.",
+    "enable": "فعّل لوحة ترتيب الصف",
+    "disable": "عطّل لوحة ترتيب الصف",
+    "saving": "جارٍ الحفظ…",
+    "updated": "تم تحديث إعداد لوحة الترتيب.",
+    "updateFailed": "تعذر تغيير إعداد لوحة الترتيب.",
+    "notOptedIn": "لم يفعّل معلمك لوحة ترتيب لأي من صفوفك."
+  },
+  "assignments": {
+    "maxAttempts": "عدد محاولات الاختبار المسموح بها: {{count}}"
+  },
+  "classResults": {
+    "backToClass": "العودة إلى الصف",
+    "title": "نتائج الاختبارات",
+    "student": "الطالب",
+    "book": "الكتاب",
+    "score": "النتيجة",
+    "completed": "تاريخ الإكمال",
+    "empty": "لم تُرسل أي محاولة اختبار بعد."
+  }
+}

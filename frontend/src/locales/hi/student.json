@@ -1,0 +1,18 @@
+{
+  "title": "मेरी पढ़ाई",
+  "greeting": "वापस स्वागत है, {{name}}",
+  "readingLevel": "{{level}} स्तर के पाठकों के लिए सुझाव",
+  "continueReading": "पढ़ना जारी रखें",
+  "continueEmpty": "आप जो पुस्तकें पढ़ रहे हैं, वे यहाँ दिखाई देंगी।",
+  "assignmentsDue": "जल्द देय कार्य",
+  "assignmentsEmpty": "इस सप्ताह आपका कोई कार्य देय नहीं है।",
+  "streak": "लगातार पढ़ने के दिन",
+  "days": "{{count}} दिन",
+  "recommendations": "आपके लिए सुझाव",
+  "recommendationsEmpty": "अभी कोई सुझाव उपलब्ध नहीं है।",
+  "openBook": "पुस्तक खोलें",
+  "pageOf": "{{count}} में से पृष्ठ {{page}}",
+  "allAssignments": "सभी कार्य देखें",
+  "dueDate": "अंतिम तिथि: {{date}}",
+  "streakSummary": "{{streak}}: {{days}}"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Mis tareas",
+  "subtitle": "Libros asignados a tus clases.",
+  "empty": "Todavía no tienes tareas asignadas.",
+  "dueDate": "Fecha de entrega",
+  "noDueDate": "Sin fecha de entrega",
+  "dueDateValue": "Fecha de entrega: {{date}}",
+  "openBook": "Abrir el libro asignado",
+  "assignmentNote": "Nota del docente",
+  "joinClassTitle": "Unirse a una clase",
+  "joinClassDescription": "Introduce el código de acceso que te dio tu docente.",
+  "joinCodeLabel": "Código de acceso de la clase",
+  "joinCodePlaceholder": "Introduce el código",
+  "joinClassButton": "Unirse a la clase",
+  "joinSuccess": "Te has unido a {{className}}.",
+  "joinError": "No se pudo unir a la clase. Comprueba el código e inténtalo de nuevo.",
+  "status": {
+    "NOT_STARTED": "Sin empezar",
+    "IN_PROGRESS": "En curso",
+    "COMPLETED": "Completada",
+    "OVERDUE": "Atrasada"
+  }
+}

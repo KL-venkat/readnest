@@ -1,0 +1,40 @@
+{
+  "title": "استكشف المكتبة",
+  "description": "اعثر على قصة تقرؤها وتتعلم منها وتستمتع بها.",
+  "loadingBooks": "جارٍ تحميل الكتب",
+  "searchLabel": "ابحث عن الكتب",
+  "searchPlaceholder": "ابحث حسب العنوان أو القصة",
+  "empty": "لا توجد كتب تطابق بحثك حتى الآن.",
+  "read": "اقرأ هذا الكتاب",
+  "level": "مستوى القراءة",
+  "languages": "اللغات المتاحة",
+  "levelValue": "مستوى القراءة: {{level}}",
+  "languagesValue": "اللغات المتاحة: {{languages}}",
+  "unspecified": "غير محدد",
+  "filters": {
+    "language": "لغة الكتاب",
+    "readingLevel": "مستوى القراءة",
+    "genre": "النوع",
+    "allLanguages": "كل اللغات",
+    "allLevels": "كل المستويات",
+    "allGenres": "كل الأنواع"
+  },
+  "pagination": {
+    "navigation": "صفحات المكتبة",
+    "page": "الصفحة {{page}} من {{count}}",
+    "previous": "الصفحة السابقة",
+    "next": "الصفحة التالية"
+  },
+  "detail": {
+    "description": "عن هذا الكتاب",
+    "genres": "الأنواع",
+    "license": "الترخيص",
+    "source": "نَسب المصدر",
+    "editions": "الطبعات المتاحة",
+    "start": "ابدأ القراءة",
+    "continue": "تابع القراءة",
+    "notFound": "هذا الكتاب غير متاح.",
+    "readEdition": "اقرأ هذه الطبعة",
+    "progressError": "تعذّر تحميل تقدّمك في القراءة."
+  }
+}

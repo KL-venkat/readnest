@@ -1,0 +1,18 @@
+{
+  "title": "قراءاتي",
+  "greeting": "مرحبًا بعودتك، {{name}}",
+  "readingLevel": "مقترحات لقراء المستوى {{level}}",
+  "continueReading": "تابع القراءة",
+  "continueEmpty": "ستظهر هنا الكتب التي تقرؤها.",
+  "assignmentsDue": "واجبات تستحق قريبًا",
+  "assignmentsEmpty": "ليس لديك واجبات مستحقة هذا الأسبوع.",
+  "streak": "أيام القراءة المتتالية",
+  "days": "{{count}} أيام",
+  "recommendations": "مقترحات لك",
+  "recommendationsEmpty": "لا توجد مقترحات متاحة بعد.",
+  "openBook": "افتح الكتاب",
+  "pageOf": "الصفحة {{page}} من {{count}}",
+  "allAssignments": "عرض كل الواجبات",
+  "dueDate": "موعد التسليم: {{date}}",
+  "streakSummary": "{{streak}}: {{days}}"
+}

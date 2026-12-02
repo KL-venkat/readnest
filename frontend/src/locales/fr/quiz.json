@@ -1,0 +1,138 @@
+{
+  "title": "Quiz de lecture",
+  "empty": "Aucun quiz n’est encore disponible. Continuez à explorer la bibliothèque.",
+  "catalog": {
+    "title": "Quiz sur vos livres",
+    "description": "Vérifiez ce que vous avez appris dans les livres que vous avez lus.",
+    "questionCount": "{{count}} questions",
+    "start": "Commencer le quiz",
+    "continue": "Continuer le quiz",
+    "viewBook": "Voir le livre",
+    "attemptsRemaining": "{{count}} tentatives restantes",
+    "unlimitedAttempts": "Vous pouvez réessayer",
+    "noAttempts": "Aucune tentative restante",
+    "empty": "Aucun quiz de livre n’est disponible pour le moment."
+  },
+  "attempt": {
+    "title": "Quiz du livre",
+    "questionProgress": "Question {{current}} sur {{count}}",
+    "previous": "Précédente",
+    "next": "Suivante",
+    "submit": "Envoyer les réponses",
+    "submitting": "Envoi…",
+    "chooseAnswer": "Choisissez une réponse",
+    "answerRequired": "Choisissez une réponse avant de continuer.",
+    "loadFailed": "Impossible de charger le quiz.",
+    "startFailed": "Impossible de commencer cette tentative.",
+    "retry": "Réessayer",
+    "submitFailed": "Impossible d’envoyer vos réponses. Réessayez.",
+    "languageUsed": "Langue du quiz : {{language}}",
+    "fallbackNotice": "Ce quiz est affiché en {{language}}, car aucune traduction n’est disponible dans la langue choisie.",
+    "returnToQuizzes": "Retour aux quiz"
+  },
+  "results": {
+    "title": "Résultats du quiz",
+    "score": "Votre score : {{score}} %",
+    "time": "Durée : {{seconds}} secondes",
+    "correct": "Correct",
+    "incorrect": "Pas tout à fait",
+    "correctSelected": "Correct — votre réponse : {{answer}}",
+    "incorrectSelected": "Votre réponse : {{answer}}",
+    "numberedQuestion": "{{number}}. {{question}}",
+    "correctAnswer": "Bonne réponse : {{answer}}",
+    "explanation": "Explication",
+    "explanationValue": "Explication : {{explanation}}",
+    "retake": "Réessayer",
+    "retakeUnavailable": "Aucune tentative restante pour ce devoir.",
+    "badge": "Vous avez gagné un nouveau badge !"
+  },
+  "badges": {
+    "title": "Mes badges",
+    "description": "Célébrez vos étapes de lecture et d’apprentissage.",
+    "streak": "Série de lecture",
+    "currentStreak": "{{count}} jours",
+    "longestStreak": "Plus longue série : {{count}} jours",
+    "earned": "Obtenu",
+    "progressCount": "Badges obtenus : {{earned}} sur {{total}}",
+    "locked": "Pas encore obtenu",
+    "earnedOn": "Obtenu le {{date}}",
+    "empty": "Vos badges apparaîtront ici au fil de vos lectures et apprentissages.",
+    "earnedToast": "Nouveau badge obtenu !",
+    "catalog": {
+      "FIRST_BOOK": {
+        "name": "Premier livre",
+        "description": "Terminez votre premier livre."
+      },
+      "SEVEN_DAY_STREAK": {
+        "name": "Série de sept jours",
+        "description": "Lisez au moins cinq minutes par jour pendant sept jours consécutifs."
+      },
+      "QUIZ_MASTER": {
+        "name": "As du quiz",
+        "description": "Obtenez au moins 80 % à cinq quiz."
+      },
+      "POLYGLOT": {
+        "name": "Polyglotte",
+        "description": "Lisez au moins cinq minutes dans chacune de trois langues."
+      }
+    }
+  },
+  "builder": {
+    "title": "Créateur de quiz",
+    "description": "Créez des questions traduites pour les livres attribués à cette classe.",
+    "book": "Livre",
+    "selectBook": "Choisir un livre",
+    "assignmentLabel": "{{book}} ({{language}})",
+    "language": "Langue de traduction",
+    "question": "Question {{number}}",
+    "questionType": "Type de question",
+    "multipleChoice": "Choix multiple",
+    "trueFalse": "Vrai ou faux",
+    "questionText": "Question",
+    "option": "Option {{number}}",
+    "correctAnswer": "Bonne réponse",
+    "options": "Choix de réponse",
+    "explanation": "Explication",
+    "addQuestion": "Ajouter une question",
+    "addOption": "Ajouter une option",
+    "removeOption": "Supprimer l’option",
+    "removeQuestion": "Supprimer la question",
+    "save": "Enregistrer le quiz",
+    "saving": "Enregistrement…",
+    "saved": "Quiz enregistré.",
+    "saveFailed": "Impossible d’enregistrer le quiz.",
+    "translationsHint": "L’anglais est obligatoire. Ajoutez des traductions dans les autres langues proposées.",
+    "empty": "Attribuez un livre à cette classe avant de créer son quiz.",
+    "invalid": "Ajoutez une question et une explication en anglais, avec au moins deux options pour chaque question.",
+    "chooseEdition": "Sélectionnez l’édition publiée utilisée pour ce devoir."
+  },
+  "leaderboard": {
+    "title": "Classement de la classe",
+    "description": "Les élèves participants peuvent voir les prénoms et les points gagnés en lisant et en répondant aux quiz.",
+    "class": "Classe",
+    "points": "{{count}} points",
+    "rank": "Rang {{rank}}",
+    "rankedName": "{{rank}}. {{name}}",
+    "disabled": "Le classement de cette classe n’est pas activé.",
+    "empty": "Aucun point pour le moment. Lisez et répondez aux quiz pour commencer.",
+    "privacy": "Votre prénom apparaît uniquement si votre professeur active le classement.",
+    "enable": "Activer le classement de la classe",
+    "disable": "Désactiver le classement de la classe",
+    "saving": "Enregistrement…",
+    "updated": "Le réglage du classement a été mis à jour.",
+    "updateFailed": "Impossible de modifier le réglage du classement.",
+    "notOptedIn": "Votre professeur n’a activé le classement dans aucune de vos classes."
+  },
+  "assignments": {
+    "maxAttempts": "{{count}} tentatives de quiz autorisées"
+  },
+  "classResults": {
+    "backToClass": "Retour à la classe",
+    "title": "Résultats des quiz",
+    "student": "Élève",
+    "book": "Livre",
+    "score": "Score",
+    "completed": "Terminé",
+    "empty": "Aucune tentative de quiz n’a encore été envoyée."
+  }
+}

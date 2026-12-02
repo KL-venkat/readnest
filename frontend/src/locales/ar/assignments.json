@@ -1,0 +1,23 @@
+{
+  "title": "واجباتي",
+  "subtitle": "الكتب المخصصة لصفوفك.",
+  "empty": "ليس لديك واجبات بعد.",
+  "dueDate": "تاريخ الاستحقاق",
+  "noDueDate": "لا يوجد تاريخ استحقاق",
+  "dueDateValue": "تاريخ الاستحقاق: {{date}}",
+  "openBook": "افتح الكتاب المخصص",
+  "assignmentNote": "ملاحظة المعلم",
+  "joinClassTitle": "انضم إلى صف",
+  "joinClassDescription": "أدخل رمز الانضمام الذي شاركه معك المعلم.",
+  "joinCodeLabel": "رمز الانضمام إلى الصف",
+  "joinCodePlaceholder": "أدخل الرمز",
+  "joinClassButton": "الانضمام إلى الصف",
+  "joinSuccess": "انضممت إلى {{className}}.",
+  "joinError": "تعذر الانضمام إلى الصف. تحقق من الرمز وحاول مرة أخرى.",
+  "status": {
+    "NOT_STARTED": "لم يبدأ",
+    "IN_PROGRESS": "قيد التقدم",
+    "COMPLETED": "مكتمل",
+    "OVERDUE": "متأخر"
+  }
+}
